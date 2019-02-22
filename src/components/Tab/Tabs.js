@@ -109,7 +109,7 @@ export class Tabs extends React.Component {
                         <b className="placeName">{place.name}</b>
                     </div>
                 </div>
-                <img onClick={Tabs.closeTab.bind(this)} key={i} src={closeImg}/>
+                <img onClick={Tabs.closeTab.bind(this)} key={i} src={closeImg} alt=""/>
             </div>
         });
 

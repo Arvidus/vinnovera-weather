@@ -22,17 +22,13 @@ export class Home extends React.Component {
     }
 
     render() {
-        const {
-            testResults
-        } = this.state;
-
         return (
 
             <div className="Home">
-                <img className="logo" src={logo}/>
+                <img className="logo" src={logo} alt=""/>
                 <SearchField/>
                 <Tabs/>
-                <img className="logoResp" src={logo}/>
+                <img className="logoResp" src={logo} alt=""/>
             </div>
         );
 
