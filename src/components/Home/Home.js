@@ -24,7 +24,7 @@ export class Home extends React.Component {
     render() {
         return (
 
-            <div className="Home">
+            <div className="Home fade-in">
                 <img className="logo" src={logo} alt=""/>
                 <SearchField/>
                 <Tabs/>

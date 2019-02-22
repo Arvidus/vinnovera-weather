@@ -20,11 +20,10 @@ export class Tabs extends React.Component {
             this.setState({
                 tabInfo: store.getState().saveSearchTabs
             });
-            console.log(this.state.tabInfo);
         });
     }
 
-    translateMeteoIcon(iconData){
+    static translateMeteoIcon(iconData){
 
         let meteo = "";
 
@@ -102,7 +101,7 @@ export class Tabs extends React.Component {
         const tabList = tabInfo.map((place, i) => {
             return <div key={i} className="tabEntry fade-in"
                         style={{background: '#' + Math.random().toString(16).substr(-6)}}>
-                <div className="icon">{this.translateMeteoIcon(place.weather[0].icon)}</div>
+                <div className="icon">{Tabs.translateMeteoIcon(place.weather[0].icon)}</div>
                 <div className="temp">
                     <div className="right">
                         <b className="tempValue">{place.main.temp}<b className="celsius">&#176;C</b></b><br/>

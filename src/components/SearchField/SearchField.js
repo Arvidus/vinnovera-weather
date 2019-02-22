@@ -19,7 +19,6 @@ export class SearchField extends React.Component {
             '&appid=fae523608f43a2c7e05c69a344aee1f0&units=metric', {}).then(res => res.json())
             .then(
                 (result) => {
-                    console.log(result);
                     if (result[Object.keys(result)[0]] !== "404") {
                         store.dispatch({
                             type: 'ADD_TAB',
