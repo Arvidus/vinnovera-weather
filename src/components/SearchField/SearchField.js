@@ -38,11 +38,6 @@ export class SearchField extends React.Component {
 
     componentDidMount() {
         this.fetchItems("Stockholm");
-        store.subscribe(() => {
-            this.setState({
-                tabInfo: store.getState().saveSearchTabs
-            });
-        });
     }
 
     inputUpdate(e) {                                              // Method for updating input state for list filter

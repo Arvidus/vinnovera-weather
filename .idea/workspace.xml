@@ -1,14 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="e36fdc0e-da21-4b32-ac4c-f703ec65f352" name="Default Changelist" comment="Element animations">
-      <change afterPath="$PROJECT_DIR$/.idea/codeStyles/codeStyleConfig.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+    <list default="true" id="e36fdc0e-da21-4b32-ac4c-f703ec65f352" name="Default Changelist" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/components/SearchField/SearchField.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/SearchField/SearchField.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/Tab/Tabs.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Tab/Tabs.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/reducers/saveSearchTabs.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/reducers/saveSearchTabs.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -120,8 +115,15 @@
       <workItem from="1550822686638" duration="3426000" />
       <workItem from="1550826420195" duration="748000" />
       <workItem from="1583420176891" duration="958000" />
-      <workItem from="1620302405013" duration="3178000" />
+      <workItem from="1620302405013" duration="5005000" />
     </task>
+    <task id="LOCAL−00001" summary="Tab index fix">
+      <created>1620305743620</created>
+      <option name="number" value="LOCAL−00001" />
+      <option name="presentableId" value="LOCAL−00001" />
+      <updated>1620305743620</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TodoView">
@@ -138,7 +140,8 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Element animations" />
-    <option name="LAST_COMMIT_MESSAGE" value="Element animations" />
+    <MESSAGE value="Tab index fix" />
+    <option name="LAST_COMMIT_MESSAGE" value="Tab index fix" />
   </component>
   <component name="hg4idea.settings">
     <option name="CHECK_INCOMING_OUTGOING" value="true" />

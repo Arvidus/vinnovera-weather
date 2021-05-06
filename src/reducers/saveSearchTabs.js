@@ -1,7 +1,17 @@
 export default function saveSearchTabs(state = [], action) {
     switch (action.type) {
         case 'ADD_TAB':
-            return state.concat([action.object]);
+            let alreadySearched = false;
+            for (let i = 0; i < state.length; i++) {
+                if (state[i].name === action.object.name) {
+                    alreadySearched = true;
+                }
+            }
+            if (alreadySearched) {
+                return state
+            } else {
+                return state.concat([action.object]);
+            }
         case 'CLOSE_TAB':
             let newState = [...state];
             let index = 0;
