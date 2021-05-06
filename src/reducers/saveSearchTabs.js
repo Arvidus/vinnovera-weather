@@ -5,6 +5,7 @@ export default function saveSearchTabs(state = [], action) {
             for (let i = 0; i < state.length; i++) {
                 if (state[i].name === action.object.name) {
                     alreadySearched = true;
+                    break
                 }
             }
             if (alreadySearched) {
