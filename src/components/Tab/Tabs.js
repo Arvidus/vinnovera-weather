@@ -89,7 +89,7 @@ export class Tabs extends React.Component {
     static closeTab(e){
         store.dispatch({
             type: 'CLOSE_TAB',
-            index: e.target.key
+            tabName: e.target.getAttribute("data")
         });
     }
 
@@ -99,7 +99,7 @@ export class Tabs extends React.Component {
         } = this.state;
 
         const tabList = tabInfo.map((place, i) => {
-            return <div key={i} className="tabEntry fade-in"
+            return <div key={place.name} className="tabEntry fade-in"
                         style={{background: '#' + Math.random().toString(16).substr(-6)}}>
                 <div className="icon">{Tabs.translateMeteoIcon(place.weather[0].icon)}</div>
                 <div className="temp">
@@ -108,7 +108,7 @@ export class Tabs extends React.Component {
                         <b className="placeName">{place.name}</b>
                     </div>
                 </div>
-                <img onClick={Tabs.closeTab.bind(this)} key={i} src={closeImg} alt=""/>
+                <img onClick={Tabs.closeTab.bind(this)} data={place.name} src={closeImg} alt=""/>
             </div>
         });
 

@@ -4,7 +4,14 @@ export default function saveSearchTabs(state = [], action) {
             return state.concat([action.object]);
         case 'CLOSE_TAB':
             let newState = [...state];
-            newState.splice(action.index, 1);
+            let index = 0;
+            for (let i = 0; i < newState.length; i++) {
+                if (newState[i].name === action.tabName) {
+                    index = i;
+                    break
+                }
+            }
+            newState.splice(index, 1);
             return newState;
         default:
             return state
