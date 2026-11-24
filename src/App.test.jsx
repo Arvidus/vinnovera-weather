@@ -1,9 +1,11 @@
 import React from 'react';
-import ReactDOM from 'react-dom';
+import { render } from '@testing-library/react';
+import { vi } from 'vitest';
 import App from './App';
 
 it('renders without crashing', () => {
-  const div = document.createElement('div');
-  ReactDOM.render(<App />, div);
-  ReactDOM.unmountComponentAtNode(div);
+  vi.stubGlobal('fetch', vi.fn(() => new Promise(() => {})));
+  const { unmount } = render(<App />);
+  unmount();
+  vi.unstubAllGlobals();
 });
