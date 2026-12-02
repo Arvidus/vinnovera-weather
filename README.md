@@ -2,7 +2,7 @@
 
 React + Redux weather app, built with [Vite](https://vite.dev/).
 
-Requires Node.js `^20.19.0 || >=22.12.0`.
+Requires Node.js 26 (LTS) or newer. Run `nvm use` to pick up the version in `.nvmrc`.
 
 ## Available Scripts
 
